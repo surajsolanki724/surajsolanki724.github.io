@@ -2,19 +2,6 @@
     "use strict";
     const $ = (s, c = document) => c.querySelector(s);
     const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-    const root = document.documentElement;
-
-    /* ---------- Theme ---------- */
-    const saved = localStorage.getItem("theme");
-    const prefersLight = window.matchMedia("(prefers-color-scheme: light)").matches;
-    root.dataset.theme = saved || (prefersLight ? "light" : "dark");
-    $$(".theme-btn").forEach((b) =>
-        b.addEventListener("click", () => {
-            const next = root.dataset.theme === "dark" ? "light" : "dark";
-            root.dataset.theme = next;
-            localStorage.setItem("theme", next);
-        })
-    );
 
     /* ---------- Mobile menu ---------- */
     const links = $(".nav-links");
@@ -70,22 +57,6 @@
     );
     $$(".reveal").forEach((el) => io.observe(el));
 
-    /* ---------- Typing effect ---------- */
-    const typed = $(".typed");
-    if (typed) {
-        const words = JSON.parse(typed.dataset.words);
-        let w = 0, c = 0, del = false;
-        const tick = () => {
-            const word = words[w];
-            typed.textContent = word.slice(0, c);
-            if (!del && c === word.length) { del = true; return setTimeout(tick, 1600); }
-            if (del && c === 0) { del = false; w = (w + 1) % words.length; }
-            c += del ? -1 : 1;
-            setTimeout(tick, del ? 38 : 80);
-        };
-        tick();
-    }
-
     /* ---------- Count-up stats ---------- */
     const counters = $$("[data-count]");
     if (counters.length) {
@@ -106,15 +77,6 @@
             });
         }, { threshold: 0.6 });
         counters.forEach((el) => co.observe(el));
-    }
-
-    /* ---------- Cursor glow ---------- */
-    const glow = $(".cursor-glow");
-    if (glow && window.matchMedia("(pointer: fine)").matches) {
-        window.addEventListener("pointermove", (e) => {
-            glow.style.left = e.clientX + "px";
-            glow.style.top = e.clientY + "px";
-        }, { passive: true });
     }
 
     /* ---------- Contact form -> mailto ---------- */
