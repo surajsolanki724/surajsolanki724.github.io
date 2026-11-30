@@ -1,67 +1,107 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
-    <title>Contact Me</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Suraj Solanki</title>
+    <meta name="description" content="Get in touch with Suraj Solanki — Senior DevOps Engineer. Email, LinkedIn, Medium, YouTube and Instagram.">
+    <meta name="theme-color" content="#070b16">
+    <link rel="canonical" href="https://surajsolanki724.github.io/contact.html">
+    <link rel="icon" href="assets/suraj.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 
 <body>
-    <div class="navbar">
-        <a class="active" href="https://surajsolanki724.github.io">Suraj Solanki</a>
-      
-        <a class="bctive" href="blog.html">Writing</a>
-        <a class="bctive" href="contact.html">Contact Me</a>
-    
+    <div class="progress"></div>
+    <div class="bg-decor" aria-hidden="true">
+        <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+        <div class="grid-overlay"></div>
     </div>
+    <div class="cursor-glow" aria-hidden="true"></div>
 
-    <header class="header">
+    <header class="nav">
         <div class="container">
-            <h1 class="heading">Contact Me</h1>
-            <p class="description">Feel free to reach out to me at ssolanki724@email.com.</p>
-            <p class="description">You can also connect with me through my social media profiles.</p>
+            <a href="index.html" class="logo" aria-label="Home"><span class="logo-mark">SS</span> Suraj<span class="gradient-text">.</span></a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="index.html#about">About</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="index.html#journey">Journey</a>
+                <a href="index.html#certifications">Certifications</a>
+                <a href="blog.html">Writing</a>
+                <a href="index.html#youtube">YouTube</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-btn" aria-label="Toggle theme">
+                    <svg class="icon i-moon"><use href="assets/icons.svg#i-moon"/></svg>
+                    <svg class="icon i-sun"><use href="assets/icons.svg#i-sun"/></svg>
+                </button>
+                <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false">
+                    <svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="main">
-        <div class="container">
-            <section class="section">
-                <h2 class="section-heading">Social Media Links</h2>
-                <div class="social-links">
-                    <a href="https://www.youtube.com/channel/UCOnzoAgntLFeKEsHWkL2x8A" class="social-link">YouTube</a>
-                    <a href="https://www.linkedin.com/in/suraj-solanki" class="social-link">LinkedIn</a>
-                    <a href="https://www.instagram.com/suraj_inreallife/?hl=en" class="social-link">Instagram</a>
-                    <!-- Add more social media links as needed -->
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow reveal">Contact</span>
+                <h1 class="reveal d1">Let's <span class="gradient-text">connect</span></h1>
+                <p class="reveal d2">Questions, collaborations or just a hello — reach out by email or through any of my social profiles.</p>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:40px">
+            <div class="container contact-grid">
+                <div class="card reveal">
+                    <h3>Find me online</h3>
+                    <p style="margin-bottom:0">I usually reply within a day or two.</p>
+                    <div class="contact-list">
+                        <a class="contact-item" href="mailto:ssolanki724@email.com"><div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-mail"/></svg></div><div><b>Email</b><span>ssolanki724@email.com</span></div></a>
+                        <a class="contact-item" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener"><div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-linkedin"/></svg></div><div><b>LinkedIn</b><span>/in/suraj-solanki</span></div></a>
+                        <a class="contact-item" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></div><div><b>Medium</b><span>surajblog.medium.com</span></div></a>
+                        <a class="contact-item" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener"><div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></div><div><b>YouTube</b><span>@Suraj_inreallife</span></div></a>
+                        <a class="contact-item" href="https://www.instagram.com/suraj_inreallife/" target="_blank" rel="noopener"><div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-instagram"/></svg></div><div><b>Instagram</b><span>@suraj_inreallife</span></div></a>
+                    </div>
                 </div>
-            </section>
-        </div>
+
+                <div class="card reveal d1">
+                    <h3>Send a message</h3>
+                    <p>This opens your email app with the message pre-filled.</p>
+                    <form id="contact-form" data-to="ssolanki724@email.com">
+                        <div class="two">
+                            <div class="field"><label for="name">Name</label><input id="name" name="name" type="text" required placeholder="Your name"></div>
+                            <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required placeholder="you@example.com"></div>
+                        </div>
+                        <div class="field"><label for="subject">Subject</label><input id="subject" name="subject" type="text" placeholder="What's this about?"></div>
+                        <div class="field"><label for="message">Message</label><textarea id="message" name="message" rows="6" required placeholder="Tell me a bit about it…"></textarea></div>
+                        <button class="btn btn-primary" type="submit" style="justify-self:start">Send message <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></button>
+                    </form>
+                </div>
+            </div>
+        </section>
     </main>
 
-     <footer class="footer">
-        
-        <div class="social-links" >
-            <center>
-            <a href="https://www.linkedin.com/in/suraj-solanki/" class="social-link">
-                <img src="linkedin.png" alt="LinkedIn" width="20" height="20">
-            </a>
-            <a href="https://surajblog.medium.com" class="social-link">
-                <img src="medium.svg" alt="Medium" width="20" height="20">
-            </a>
-            <a href="https://www.youtube.com/channel/UCOnzoAgntLFeKEsHWkL2x8A" class="social-link">
-                <img src="yt.png" alt="YouTube" width="20" height="20">
-            </a>
-            <a href="https://www.instagram.com/suraj_inrealife/?hl=en" class="social-link">
-                <img src="instagram.svg" alt="Instagram" width="20" height="20">
-            </a>
-            </center>
-        </div>
-        <div class="container">
-            <center>
-                <p>&copy; 2023 Suraj Solanki</p>
-               </center>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Suraj Solanki. Crafted with care.</p>
+            <div class="socials">
+                <a class="social" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="assets/icons.svg#i-linkedin"/></svg></a>
+                <a class="social" href="https://surajblog.medium.com/" target="_blank" rel="noopener" aria-label="Medium"><svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></a>
+                <a class="social" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></a>
+                <a class="social" href="https://www.instagram.com/suraj_inreallife/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="assets/icons.svg#i-instagram"/></svg></a>
             </div>
+        </div>
     </footer>
+
+    <button class="to-top" aria-label="Back to top"><svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></button>
+    <script src="script.js"></script>
 </body>
 
 </html>

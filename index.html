@@ -1,75 +1,364 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
-    <title>Suraj Solanki - Senior DevOps Engineer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Suraj Solanki — Senior DevOps Engineer · Cloud · Kubernetes · OpenShift</title>
+    <meta name="description" content="Portfolio of Suraj Solanki, a Senior DevOps Engineer specialising in AWS, Kubernetes, OpenShift, Terraform and CI/CD automation. Read my blogs and watch my videos.">
+    <meta name="theme-color" content="#070b16">
+    <link rel="canonical" href="https://surajsolanki724.github.io/">
+    <link rel="icon" href="assets/suraj.jpg">
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Suraj Solanki — Senior DevOps Engineer">
+    <meta property="og:description" content="Cloud, Kubernetes, OpenShift & automation. Portfolio, blogs and videos.">
+    <meta property="og:url" content="https://surajsolanki724.github.io/">
+    <meta property="og:image" content="https://surajsolanki724.github.io/assets/suraj.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 
 <body>
-
-    <div class="navbar">
-        <a class="active" href="https://surajsolanki724.github.io">Suraj Solanki</a>
-        <a class="bctive" href="blog.html">Writing</a>
-        <a class="bctive" href="contact.html">Contact Me</a>
-    
+    <div class="progress"></div>
+    <div class="bg-decor" aria-hidden="true">
+        <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+        <div class="grid-overlay"></div>
     </div>
-    
-    <header class="header">
-        <div class="container">
-            <h1 class="heading">Suraj Solanki</h1>
-            <h2 class="sub-heading">Senior DevOps Engineer</h2>
-            <img class="profile-image" src="profile.jpg" alt="Suraj Solanki">
-            <p class="bio">
-            Skilled Cloud & DevOps Engineer having 4 Years of experience on deploying and maintaining Infrastructure on AWS cloud which includes a wide range of AWS services such as EC2, S3 buckets, EBS, IAM, EFS, Route 53, lambda, CloudFront etc. I Implemented process and quality improvements through task automation. Worked on automating AWS infra with Infrastructure as a code service using Terraform, CloudFormation and routine maintenance tasks using shell script and python. I Worked on developing and maintaining fully automated CI/CD pipelines for code deployment using Jenkins & AWS CodePipeline. I Managed GitHub repositories for version control including branching and tagging. I Provisioned Docker containers and deployed features using Ansible. I Worked on orchestrating Docker container clusters using Kubernetes. I have Experience with automating the infrastructure using CloudFormation and Terraform. I Worked on AWS Control Tower to implement Disaster Recovery Setup using Cloud Endure with Advanced AWS networking. I Administered and handled Linux server operations like user creation, Cron job creation, scheduling, LVM for the better flexibility of space management. I Configured security groups for EC2 Windows and Linux instances and troubleshot TCP/IP network connectivity issues. I Worked on setting up patch management for servers maintained on AWS cloud to keep them updated with the latest patches released. And passionate about learning technologies. In the Industry this passion remains with me. There is certainly more to learn yet more problems to solve, more to build and for this, I am very grateful.
+    <div class="cursor-glow" aria-hidden="true"></div>
 
-            </p>
+    <!-- ===== NAV ===== -->
+    <header class="nav">
+        <div class="container">
+            <a href="index.html" class="logo" aria-label="Home"><span class="logo-mark">SS</span> Suraj<span class="gradient-text">.</span></a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#journey">Journey</a>
+                <a href="#certifications">Certifications</a>
+                <a href="#writing">Writing</a>
+                <a href="#youtube">YouTube</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-btn" aria-label="Toggle theme">
+                    <svg class="icon i-moon"><use href="assets/icons.svg#i-moon"/></svg>
+                    <svg class="icon i-sun"><use href="assets/icons.svg#i-sun"/></svg>
+                </button>
+                <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false">
+                    <svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
         </div>
     </header>
-    
-   
-    <main class="main">
-        <div class="container">
-            <section class="section">
-                <h2 class="section-heading">Certifications</h2>
-                <ul class="certifications">
-                    <li><a href="https://www.credly.com/badges/4c3d4dc1-750e-45f3-842a-540ea76370a8/public_url">AWS Certified Solutions Architect – Associate</a></li>
-                    <li><a href="https://www.credly.com/badges/989b694e-0e4e-4082-863a-1e41e068d612/public_url">CKS: Certified Kubernetes Security Specialist</a></li>
-                    <li><a href="https://www.credly.com/badges/7577dd1d-1922-4abe-bb1f-a0118a4b50d8/public_url">CKA: Certified Kubernetes Administrator</a></li>
-                    <li><a href="https://www.credly.com/badges/f369d048-7bed-4f08-84f1-ab68c7ab390c/public_url">Microsoft Certified: Azure Fundamentals</a></li>
-                    <li><a href="https://www.credly.com/badges/7c7b8ddd-d1c5-41f0-8524-c5bbc39f0584/public_url">HashiCorp Certified: Terraform Associate (002)</a></li>
-                    <li><a href="https://www.credly.com/badges/41de68f6-a999-4f96-99ba-96a183e7fc78/public_url">Red Hat Certified System Administrator (RHCSA)</a></li>
-                    <li><a href="https://www.credly.com/badges/989b694e-0e4e-4082-863a-1e41e068d612/public_url">Red Hat Certified System Administrator (RHCSA)</a></li>
-                </ul>
-            </section>
+
+    <main>
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <div class="pill reveal"><span class="pulse"></span> Open to exciting DevOps &amp; Cloud opportunities</div>
+                    <h1 class="reveal d1">Hi, I'm <span class="gradient-text">Suraj Solanki</span></h1>
+                    <div class="role reveal d2">I build <span class="typed gradient-text" data-words='["scalable cloud platforms","Kubernetes &amp; OpenShift clusters","CI/CD pipelines","secure infrastructure as code","things worth sharing"]'></span></div>
+                    <p class="lead reveal d2">Senior DevOps Engineer who turns complex infrastructure into reliable, automated systems — and writes &amp; talks about it along the way.</p>
+                    <div class="hero-cta reveal d3">
+                        <a href="#writing" class="btn btn-primary">Read my blogs <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></a>
+                        <a href="contact.html" class="btn btn-ghost">Let's talk <svg class="icon"><use href="assets/icons.svg#i-mail"/></svg></a>
+                    </div>
+                    <div class="socials reveal d4">
+                        <a class="social" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="assets/icons.svg#i-linkedin"/></svg></a>
+                        <a class="social" href="https://surajblog.medium.com/" target="_blank" rel="noopener" aria-label="Medium"><svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></a>
+                        <a class="social" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></a>
+                        <a class="social" href="https://www.instagram.com/suraj_inreallife/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="assets/icons.svg#i-instagram"/></svg></a>
+                    </div>
+                </div>
+
+                <div class="hero-visual reveal d2">
+                    <div class="photo-wrap">
+                        <picture>
+                            <source srcset="assets/suraj.webp" type="image/webp">
+                            <img src="assets/suraj.jpg" alt="Portrait of Suraj Solanki" width="900" height="835" fetchpriority="high">
+                        </picture>
+                        <div class="badge t1"><svg class="icon"><use href="assets/icons.svg#i-cloud"/></svg><div>AWS &amp; Azure<small>Cloud Architect</small></div></div>
+                        <div class="badge t2"><svg class="icon"><use href="assets/icons.svg#i-cube"/></svg><div>CKA · CKS<small>Kubernetes certified</small></div></div>
+                        <div class="badge t3"><svg class="icon"><use href="assets/icons.svg#i-loop"/></svg><div>CI/CD<small>Automation first</small></div></div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-hint"><span></span>Scroll</div>
+        </section>
+
+        <!-- ===== MARQUEE ===== -->
+        <div class="marquee" aria-label="Technologies I work with">
+            <div class="marquee-track">
+                <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">OpenShift</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">ArgoCD</span><span class="chip">HashiCorp Vault</span><span class="chip">Kasten K10</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">GitHub Actions</span><span class="chip">CloudFormation</span>
+                <span class="chip">AWS</span><span class="chip">Azure</span><span class="chip">Kubernetes</span><span class="chip">OpenShift</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Docker</span><span class="chip">Jenkins</span><span class="chip">ArgoCD</span><span class="chip">HashiCorp Vault</span><span class="chip">Kasten K10</span><span class="chip">Python</span><span class="chip">Bash</span><span class="chip">Linux</span><span class="chip">GitHub Actions</span><span class="chip">CloudFormation</span>
+            </div>
         </div>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="about-photo reveal">
+                    <img src="assets/suraj.jpg" alt="Suraj Solanki smiling with sunglasses" loading="lazy">
+                    <span class="tag">📍 India · Building in the cloud</span>
+                </div>
+                <div class="about-text">
+                    <span class="eyebrow reveal">About me</span>
+                    <h2 class="sec-title reveal d1">Passionate about <span class="gradient-text">automation</span> &amp; reliable infrastructure.</h2>
+                    <p class="reveal d2">I'm a <strong>Cloud &amp; DevOps Engineer</strong> who designs, deploys and maintains infrastructure on <strong>AWS</strong> — EC2, S3, EBS, IAM, EFS, Route 53, Lambda, CloudFront and more — and I automate it end to end with <strong>Terraform</strong>, <strong>CloudFormation</strong>, shell and Python.</p>
+                    <p class="reveal d2">I build fully automated <strong>CI/CD pipelines</strong> with Jenkins and AWS CodePipeline, orchestrate containers on <strong>Kubernetes</strong>, and run production-grade <strong>OpenShift</strong> platforms with backup, DR and virtualization. I've also worked on Disaster Recovery with AWS Control Tower, advanced networking, patch management and Linux administration.</p>
+                    <p class="reveal d3">There's always more to learn and more problems to solve — and I love sharing what I learn through blogs and videos.</p>
+                    <div class="stats">
+                        <div class="card stat reveal d2"><b data-count="4" data-suffix="+">0</b><span>Years experience</span></div>
+                        <div class="card stat reveal d3"><b data-count="7" data-suffix="+">0</b><span>Certifications</span></div>
+                        <div class="card stat reveal d4"><b data-count="15" data-suffix="+">0</b><span>Technical articles</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="eyebrow reveal">What I do</span>
+                    <h2 class="sec-title reveal d1">Skills &amp; <span class="gradient-text">Expertise</span></h2>
+                    <p class="sec-sub reveal d2">From cloud foundations to container platforms, I cover the full DevOps lifecycle.</p>
+                </div>
+                <div class="skills-grid">
+                    <article class="card reveal">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-cloud"/></svg></div>
+                        <h3>Cloud Infrastructure</h3>
+                        <p>Designing resilient, cost-aware, multi-account cloud environments with advanced networking and DR.</p>
+                        <ul class="tags"><li>AWS</li><li>Azure</li><li>Control Tower</li><li>VPC</li><li>CloudEndure</li></ul>
+                    </article>
+                    <article class="card reveal d1">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-cube"/></svg></div>
+                        <h3>Containers &amp; Orchestration</h3>
+                        <p>Running production clusters on Kubernetes and OpenShift, including bare-metal and virtualization.</p>
+                        <ul class="tags"><li>Kubernetes</li><li>OpenShift</li><li>Docker</li><li>Helm</li><li>Kasten K10</li><li>Velero</li></ul>
+                    </article>
+                    <article class="card reveal d2">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-code"/></svg></div>
+                        <h3>Infrastructure as Code</h3>
+                        <p>Everything versioned, repeatable and reviewable — no more click-ops.</p>
+                        <ul class="tags"><li>Terraform</li><li>CloudFormation</li><li>Ansible</li><li>Git</li></ul>
+                    </article>
+                    <article class="card reveal">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-loop"/></svg></div>
+                        <h3>CI/CD &amp; GitOps</h3>
+                        <p>Fully automated build, test and deploy pipelines with progressive delivery.</p>
+                        <ul class="tags"><li>Jenkins</li><li>CodePipeline</li><li>ArgoCD</li><li>GitHub</li></ul>
+                    </article>
+                    <article class="card reveal d1">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-shield"/></svg></div>
+                        <h3>Security &amp; Secrets</h3>
+                        <p>Secrets management, identity integration and hardened clusters.</p>
+                        <ul class="tags"><li>HashiCorp Vault</li><li>OIDC</li><li>IAM</li><li>External Secrets</li><li>CKS</li></ul>
+                    </article>
+                    <article class="card reveal d2">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-chart"/></svg></div>
+                        <h3>Linux &amp; Operations</h3>
+                        <p>Server administration, scripting, patching and engineering-metrics tooling.</p>
+                        <ul class="tags"><li>RHEL / Linux</li><li>Bash</li><li>Python</li><li>LVM</li><li>DevLake</li></ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== JOURNEY ===== -->
+        <section class="section" id="journey">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="eyebrow reveal">Highlights</span>
+                    <h2 class="sec-title reveal d1">What I've been <span class="gradient-text">building</span></h2>
+                    <p class="sec-sub reveal d2">A snapshot of the kind of problems I solve day to day.</p>
+                </div>
+                <div class="timeline">
+                    <div class="tl-item reveal"><div class="card">
+                        <span class="when">OpenShift &amp; Bare Metal</span>
+                        <h3>Production OpenShift platforms</h3>
+                        <p>HAProxy load balancing with VIP for bare-metal clusters, fixed-port exposure with External IPs, secondary NICs for VMs, cross-namespace VM migration with OpenShift Virtualization.</p>
+                    </div></div>
+                    <div class="tl-item reveal"><div class="card">
+                        <span class="when">Backup &amp; Disaster Recovery</span>
+                        <h3>Data protection with Kasten K10 &amp; Velero</h3>
+                        <p>End-to-end backup and DR strategies for Kubernetes and OpenShift — including OAuth integration and TrueNAS storage targets.</p>
+                    </div></div>
+                    <div class="tl-item reveal"><div class="card">
+                        <span class="when">Cloud Automation</span>
+                        <h3>AWS infrastructure &amp; CI/CD at scale</h3>
+                        <p>Automated AWS infra with Terraform and CloudFormation, Jenkins &amp; CodePipeline delivery, Ansible-provisioned Docker workloads and DR using Control Tower.</p>
+                    </div></div>
+                    <div class="tl-item reveal"><div class="card">
+                        <span class="when">Security &amp; Secrets</span>
+                        <h3>Vault, OIDC &amp; secret operators</h3>
+                        <p>HashiCorp Vault multi-node clusters, Google OIDC login, Terraform + Jenkins pipelines for Vault resources, and External Secrets with Azure Key Vault.</p>
+                    </div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== CERTIFICATIONS ===== -->
+        <section class="section" id="certifications">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="eyebrow reveal">Credentials</span>
+                    <h2 class="sec-title reveal d1">Certifications &amp; <span class="gradient-text">Badges</span></h2>
+                    <p class="sec-sub reveal d2">Industry-recognised, verifiable credentials.</p>
+                </div>
+                <div class="cert-grid">
+                    <a class="card cert reveal" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-award"/></svg></div>
+                        <div><h4>AWS Certified DevOps Engineer – Professional</h4><small>Amazon Web Services · DOP-C02</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal d1" href="https://www.credly.com/badges/4c3d4dc1-750e-45f3-842a-540ea76370a8/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-award"/></svg></div>
+                        <div><h4>AWS Certified Solutions Architect – Associate</h4><small>Amazon Web Services</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal d2" href="https://www.credly.com/badges/989b694e-0e4e-4082-863a-1e41e068d612/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-shield"/></svg></div>
+                        <div><h4>CKS: Certified Kubernetes Security Specialist</h4><small>CNCF · Linux Foundation</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal" href="https://www.credly.com/badges/7577dd1d-1922-4abe-bb1f-a0118a4b50d8/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-cube"/></svg></div>
+                        <div><h4>CKA: Certified Kubernetes Administrator</h4><small>CNCF · Linux Foundation</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal d1" href="https://www.credly.com/badges/7c7b8ddd-d1c5-41f0-8524-c5bbc39f0584/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-code"/></svg></div>
+                        <div><h4>HashiCorp Certified: Terraform Associate (002)</h4><small>HashiCorp</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal d2" href="https://www.credly.com/badges/41de68f6-a999-4f96-99ba-96a183e7fc78/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-chart"/></svg></div>
+                        <div><h4>Red Hat Certified System Administrator (RHCSA)</h4><small>Red Hat</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                    <a class="card cert reveal" href="https://www.credly.com/badges/f369d048-7bed-4f08-84f1-ab68c7ab390c/public_url" target="_blank" rel="noopener">
+                        <div class="skill-ico"><svg class="icon"><use href="assets/icons.svg#i-cloud"/></svg></div>
+                        <div><h4>Microsoft Certified: Azure Fundamentals</h4><small>Microsoft</small></div>
+                        <svg class="icon arrow"><use href="assets/icons.svg#i-arrow"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WRITING ===== -->
+        <section class="section" id="writing">
+            <div class="container">
+                <div class="sec-head center">
+                    <span class="eyebrow reveal">Blog</span>
+                    <h2 class="sec-title reveal d1">Latest from <span class="gradient-text">Medium</span></h2>
+                    <p class="sec-sub reveal d2">Hands-on guides on Kubernetes, OpenShift, DevOps and cloud — straight from real projects.</p>
+                </div>
+                <div class="blog-grid">
+                    <a class="card post featured reveal" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="fx">
+                            <div class="meta"><span class="cat">Featured · OpenShift</span><span>Apr</span></div>
+                            <h3>Integrating Kasten K10 with TrueNAS for Backup on OpenShift</h3>
+                            <p>Modern Kubernetes environments require reliable backup and disaster recovery. Kasten K10 is a Kubernetes-native data protection platform…</p>
+                            <span class="read">Read on Medium <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                        </div>
+                    </a>
+                    <a class="card post reveal" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">Backup &amp; DR</span><span>Mar</span></div>
+                        <h3>Kasten K10 Disaster Recovery (DR) Setup Guide for Kubernetes / OpenShift</h3>
+                        <p>Strong DR strategies for modern Kubernetes platforms — protecting apps and persistent data.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                    <a class="card post reveal d1" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">OpenShift</span><span>Virtualization</span></div>
+                        <h3>Migrating Virtual Machines Across Namespaces in OpenShift Virtualization</h3>
+                        <p>Moving VMs between dev, pre-production and production namespaces the right way.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                    <a class="card post reveal d2" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">Kubernetes</span><span>Guide</span></div>
+                        <h3>Kubernetes Descheduler Guide: Keep Your Cluster Balanced Automatically</h3>
+                        <p>Rebalance workloads across nodes automatically with the Descheduler.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                    <a class="card post reveal" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">OpenShift</span><span>Dec 22, 2025</span></div>
+                        <h3>HAProxy Load Balancer Setup for OpenShift Bare-Metal Cluster (With VIP)</h3>
+                        <p>Replacing managed cloud load balancers on bare metal with HAProxy and a virtual IP.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                    <a class="card post reveal d1" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">Career</span><span>Aug 28, 2025</span></div>
+                        <h3>My Journey to Cracking the AWS DevOps Professional Exam</h3>
+                        <p>How I cleared AWS Certified DevOps Engineer – Professional (DOP-C02) and what I learned.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                    <a class="card post reveal d2" href="https://surajblog.medium.com/" target="_blank" rel="noopener">
+                        <div class="meta"><span class="cat">DevOps</span><span>Jul 21, 2025</span></div>
+                        <h3>Installing DevLake for KPI Management to Track GitHub PRs, Jira Efforts and More</h3>
+                        <p>Measure software delivery performance with the open-source Apache DevLake.</p>
+                        <span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span>
+                    </a>
+                </div>
+                <div class="center-cta reveal">
+                    <a href="blog.html" class="btn btn-primary">View all articles <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== YOUTUBE ===== -->
+        <section class="section" id="youtube">
+            <div class="container">
+                <a class="card yt-card reveal" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener">
+                    <div class="yt-thumb">
+                        <div class="yt-play"><svg class="icon"><use href="assets/icons.svg#i-play"/></svg></div>
+                        <span class="handle">@Suraj_inreallife</span>
+                    </div>
+                    <div class="yt-info">
+                        <span class="eyebrow">YouTube</span>
+                        <h3>Watch me on <span class="gradient-text">Suraj in Real Life</span></h3>
+                        <p>Videos on tech, DevOps, learning and life beyond the terminal. Subscribe and join the journey.</p>
+                        <span class="btn btn-primary">Visit channel <svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <!-- ===== CTA ===== -->
+        <section class="section" id="contact">
+            <div class="container">
+                <div class="cta-box reveal">
+                    <h2>Let's build something great together</h2>
+                    <p>Have a project, a question or just want to talk DevOps? My inbox is always open.</p>
+                    <a href="contact.html" class="btn">Get in touch <svg class="icon"><use href="assets/icons.svg#i-mail"/></svg></a>
+                </div>
+            </div>
+        </section>
     </main>
 
+    <!-- ===== FOOTER ===== -->
     <footer class="footer">
-        
-        <div class="social-links" >
-            <center>
-            <a href="https://www.linkedin.com/in/suraj-solanki/" class="social-link">
-                <img src="linkedin.png" alt="LinkedIn" width="20" height="20">
-            </a>
-            <a href="https://surajblog.medium.com" class="social-link">
-                <img src="medium.svg" alt="Medium" width="20" height="20">
-            </a>
-            <a href="https://www.youtube.com/channel/UCOnzoAgntLFeKEsHWkL2x8A" class="social-link">
-                <img src="yt.png" alt="YouTube" width="20" height="20">
-            </a>
-            <a href="https://www.instagram.com/suraj_inrealife/?hl=en" class="social-link">
-                <img src="instagram.svg" alt="Instagram" width="20" height="20">
-            </a>
-            </center>
-        </div>
-        <div class="container">
-            <center>
-                <p>&copy; 2023 Suraj Solanki</p>
-               </center>
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Suraj Solanki. Crafted with care.</p>
+            <div class="socials">
+                <a class="social" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="assets/icons.svg#i-linkedin"/></svg></a>
+                <a class="social" href="https://surajblog.medium.com/" target="_blank" rel="noopener" aria-label="Medium"><svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></a>
+                <a class="social" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></a>
+                <a class="social" href="https://www.instagram.com/suraj_inreallife/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="assets/icons.svg#i-instagram"/></svg></a>
             </div>
+        </div>
     </footer>
+
+    <button class="to-top" aria-label="Back to top"><svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></button>
+    <script src="script.js"></script>
 </body>
 
 </html>

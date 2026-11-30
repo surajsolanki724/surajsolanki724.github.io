@@ -1,107 +1,127 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 
 <head>
     <meta charset="UTF-8">
-    <title>Technical Blogs on DevOps, Cloud & More!!</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Writing — Technical Blogs on DevOps, Cloud &amp; Kubernetes | Suraj Solanki</title>
+    <meta name="description" content="Technical articles by Suraj Solanki on Kubernetes, OpenShift, AWS, Vault, Terraform and DevOps.">
+    <meta name="theme-color" content="#070b16">
+    <link rel="canonical" href="https://surajsolanki724.github.io/blog.html">
+    <link rel="icon" href="assets/suraj.jpg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <script>try{var t=localStorage.getItem("theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 
 <body>
-    <div class="navbar">
-        <a class="active" href="https://surajsolanki724.github.io">Suraj Solanki</a>
-      
-        <a class="bctive" href="blog.html">Writing</a>
-        <a class="bctive" href="contact.html">Contact Me</a>
-    
+    <div class="progress"></div>
+    <div class="bg-decor" aria-hidden="true">
+        <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+        <div class="grid-overlay"></div>
     </div>
-    <header class="header">
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <header class="nav">
         <div class="container">
-            <h1 class="heading">Technical Blogs on DevOps, Cloud & More!!</h1>
-            <p class="description">Here, I share my insights, experiences, and thoughts on various topics. Feel free to explore and leave comments.</p>
+            <a href="index.html" class="logo" aria-label="Home"><span class="logo-mark">SS</span> Suraj<span class="gradient-text">.</span></a>
+            <nav class="nav-links" aria-label="Main">
+                <a href="index.html#about">About</a>
+                <a href="index.html#skills">Skills</a>
+                <a href="index.html#journey">Journey</a>
+                <a href="index.html#certifications">Certifications</a>
+                <a href="blog.html" class="active">Writing</a>
+                <a href="index.html#youtube">YouTube</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="icon-btn theme-btn" aria-label="Toggle theme">
+                    <svg class="icon i-moon"><use href="assets/icons.svg#i-moon"/></svg>
+                    <svg class="icon i-sun"><use href="assets/icons.svg#i-sun"/></svg>
+                </button>
+                <button class="icon-btn menu-btn" aria-label="Menu" aria-expanded="false">
+                    <svg class="icon" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M4 7h16M4 12h16M4 17h16"/></svg>
+                </button>
+            </div>
         </div>
     </header>
 
-    <main class="main">
-        <div class="container">
-            <section class="section">
-                <h2 class="section-heading">Blog Posts</h2>
-                <ul class="blog-posts">
-                    <li>
-                        <a href="https://medium.com/@surajblog/velero-for-kubernetes-backup-and-restore-10fba3a5efa4" target="_blank">
-                            Velero for Kubernetes Backup and Restore
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/external-secret-operator-integration-with-azure-key-vault-6eea4168bfeb" target="_blank">
-                            External Secret Operator Integration with Azure Key Vault
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/simplified-deployment-of-kubernetes-dashboard-with-alb-ingress-controller-bf3396c0dc54" target="_blank">
-                            Simplified Deployment of Kubernetes Dashboard with ALB Ingress Controller
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/vault-integration-with-google-oidc-provider-f3e12c9d3ef7" target="_blank">
-                            Hashicorp Vault Integration with Google OIDC 
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/chaos-testing-with-eks-cluster-and-argocd-cb2f43961dbc" target="_blank">
-                            Chaos Testing with EKS Cluster and ArgoCD
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/streamlining-vault-resources-deployment-with-terraform-and-jenkins-ci-cd-pipeline-73683c3994bf" target="_blank">
-                            Streamlining Vault Resources Deployment with Terraform and Jenkins CI/CD Pipeline
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/effortless-kubernetes-cluster-deployment-with-kubeadm-and-containerd-58cc58f2d023" target="_blank">
-                            Effortless Kubernetes Cluster Deployment with Kubeadm and Containerd
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/mount-aws-s3-bucket-on-amazon-ec2-9f18b48d4f04" target="_blank">
-                            Mount AWS S3 Bucket On Amazon EC2
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://medium.com/@surajblog/hashicorp-vault-multi-node-cluster-setup-on-aws-ec2-with-dynamodb-ebd57a0070e2" target="_blank">
-                            Hashicorp Vault Multi Node Cluster Setup on AWS EC2 with DynamoDB
-                        </a>
-                    </li>
-                  
-                </ul>
-            </section>
-        </div>
+    <main>
+        <section class="page-hero">
+            <div class="container">
+                <span class="eyebrow reveal">Writing</span>
+                <h1 class="reveal d1">Technical blogs on <span class="gradient-text">DevOps, Cloud &amp; more</span></h1>
+                <p class="reveal d2">Insights, experiences and step-by-step guides from real-world projects. Pick a topic or search below.</p>
+                <div class="field reveal d3" style="max-width:480px;margin:34px auto 0">
+                    <input id="search" type="search" placeholder="Search articles… (e.g. Vault, OpenShift, Terraform)" aria-label="Search articles">
+                </div>
+            </div>
+        </section>
+
+        <section class="section" style="padding-top:40px">
+            <div class="container">
+                <div class="blog-grid" id="posts">
+                    <!-- ===== Latest ===== -->
+                    <a class="card post reveal" data-t="kasten k10 truenas backup openshift" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">OpenShift</span><span>Apr</span></div><h3>Integrating Kasten K10 with TrueNAS for Backup on OpenShift</h3><p>Reliable backup and disaster recovery with a Kubernetes-native data protection platform.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="kasten k10 disaster recovery dr kubernetes openshift" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">Backup &amp; DR</span><span>Mar</span></div><h3>Kasten K10 Disaster Recovery (DR) Setup Guide for Kubernetes / OpenShift</h3><p>Strong DR strategies that protect applications and persistent data.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="migrating virtual machines namespaces openshift virtualization vm" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">OpenShift</span><span>Virtualization</span></div><h3>Migrating Virtual Machines Across Namespaces in OpenShift Virtualization</h3><p>Move VMs between dev, pre-prod and prod namespaces.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="kubernetes descheduler cluster balance" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">Kubernetes</span><span>Guide</span></div><h3>Kubernetes Descheduler Guide: Keep Your Cluster Balanced Automatically</h3><p>Rebalance workloads across nodes automatically.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="haproxy load balancer openshift bare-metal vip" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">OpenShift</span><span>Dec 22, 2025</span></div><h3>HAProxy Load Balancer Setup for OpenShift Bare-Metal Cluster (With VIP)</h3><p>A load-balancer setup for bare metal where no cloud LB exists.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="aws devops professional exam certification dop-c02" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">Career</span><span>Aug 28, 2025</span></div><h3>My Journey to Cracking the AWS DevOps Professional Exam</h3><p>How I cleared AWS DOP-C02 and what I learned along the way.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="devlake kpi github jira apache" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">DevOps</span><span>Jul 21, 2025</span></div><h3>Installing DevLake for KPI Management to Track GitHub PRs, Jira Efforts and More</h3><p>Measure software delivery performance with Apache DevLake.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="secondary network interface vm openshift bond" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">OpenShift</span><span>Jul 17, 2025</span></div><h3>How to Attach a Secondary Network Interface to VMs in OpenShift without a bond</h3><p>Let VMs bypass the pod network and connect directly to the node's network.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="veeam kasten k10 openshift oauth bare metal" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">Backup &amp; DR</span><span>May 19, 2025</span></div><h3>Installing Veeam Kasten K10 on OpenShift Bare Metal with OAuth Integration</h3><p>Install and secure Kasten K10 with OpenShift OAuth.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="exposing fixed ports external ip openshift bare metal" href="https://surajblog.medium.com/" target="_blank" rel="noopener"><div class="meta"><span class="cat">OpenShift</span><span>May 9, 2025</span></div><h3>Exposing Fixed Ports to External Applications in OpenShift Bare Metal Using External IPs</h3><p>Expose services on fixed ports when running on bare metal.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+
+                    <!-- ===== Earlier ===== -->
+                    <a class="card post reveal" data-t="velero kubernetes backup restore" href="https://medium.com/@surajblog/velero-for-kubernetes-backup-and-restore-10fba3a5efa4" target="_blank" rel="noopener"><div class="meta"><span class="cat">Backup &amp; DR</span><span>Kubernetes</span></div><h3>Velero for Kubernetes Backup and Restore</h3><p>Back up and restore cluster resources and volumes with Velero.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="external secret operator azure key vault" href="https://medium.com/@surajblog/external-secret-operator-integration-with-azure-key-vault-6eea4168bfeb" target="_blank" rel="noopener"><div class="meta"><span class="cat">Security</span><span>Azure</span></div><h3>External Secret Operator Integration with Azure Key Vault</h3><p>Sync secrets from Azure Key Vault into Kubernetes.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="kubernetes dashboard alb ingress controller aws" href="https://medium.com/@surajblog/simplified-deployment-of-kubernetes-dashboard-with-alb-ingress-controller-bf3396c0dc54" target="_blank" rel="noopener"><div class="meta"><span class="cat">Kubernetes</span><span>AWS</span></div><h3>Simplified Deployment of Kubernetes Dashboard with ALB Ingress Controller</h3><p>Expose the Kubernetes Dashboard through an AWS ALB.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="hashicorp vault google oidc" href="https://medium.com/@surajblog/vault-integration-with-google-oidc-provider-f3e12c9d3ef7" target="_blank" rel="noopener"><div class="meta"><span class="cat">Security</span><span>Vault</span></div><h3>HashiCorp Vault Integration with Google OIDC</h3><p>Single sign-on for Vault using Google as the OIDC provider.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="chaos testing eks cluster argocd" href="https://medium.com/@surajblog/chaos-testing-with-eks-cluster-and-argocd-cb2f43961dbc" target="_blank" rel="noopener"><div class="meta"><span class="cat">Reliability</span><span>EKS</span></div><h3>Chaos Testing with EKS Cluster and ArgoCD</h3><p>Build confidence in your platform with chaos experiments.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="vault terraform jenkins ci/cd pipeline resources" href="https://medium.com/@surajblog/streamlining-vault-resources-deployment-with-terraform-and-jenkins-ci-cd-pipeline-73683c3994bf" target="_blank" rel="noopener"><div class="meta"><span class="cat">CI/CD</span><span>Terraform</span></div><h3>Streamlining Vault Resources Deployment with Terraform and Jenkins CI/CD Pipeline</h3><p>Manage Vault configuration as code through a pipeline.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="kubernetes kubeadm containerd cluster deployment" href="https://medium.com/@surajblog/effortless-kubernetes-cluster-deployment-with-kubeadm-and-containerd-58cc58f2d023" target="_blank" rel="noopener"><div class="meta"><span class="cat">Kubernetes</span><span>Kubeadm</span></div><h3>Effortless Kubernetes Cluster Deployment with Kubeadm and Containerd</h3><p>Bootstrap a cluster step by step with kubeadm and containerd.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="mount aws s3 bucket amazon ec2" href="https://medium.com/@surajblog/mount-aws-s3-bucket-on-amazon-ec2-9f18b48d4f04" target="_blank" rel="noopener"><div class="meta"><span class="cat">AWS</span><span>S3 · EC2</span></div><h3>Mount AWS S3 Bucket On Amazon EC2</h3><p>Use an S3 bucket as a filesystem on your EC2 instance.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                    <a class="card post reveal" data-t="hashicorp vault multi node cluster aws ec2 dynamodb" href="https://medium.com/@surajblog/hashicorp-vault-multi-node-cluster-setup-on-aws-ec2-with-dynamodb-ebd57a0070e2" target="_blank" rel="noopener"><div class="meta"><span class="cat">Security</span><span>Vault · AWS</span></div><h3>Hashicorp Vault Multi Node Cluster Setup on AWS EC2 with DynamoDB</h3><p>A highly available Vault cluster backed by DynamoDB.</p><span class="read">Read <svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></span></a>
+                </div>
+                <p id="empty" class="sec-sub" style="display:none;text-align:center;margin:40px auto 0">No articles match your search — try another keyword.</p>
+                <div class="center-cta reveal">
+                    <a href="https://surajblog.medium.com/" target="_blank" rel="noopener" class="btn btn-primary">More on Medium <svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
-        
-        <div class="social-links" >
-            <center>
-            <a href="https://www.linkedin.com/in/suraj-solanki/" class="social-link">
-                <img src="linkedin.png" alt="LinkedIn" width="20" height="20">
-            </a>
-            <a href="https://surajblog.medium.com" class="social-link">
-                <img src="medium.svg" alt="Medium" width="20" height="20">
-            </a>
-            <a href="https://www.youtube.com/channel/UCOnzoAgntLFeKEsHWkL2x8A" class="social-link">
-                <img src="yt.png" alt="YouTube" width="20" height="20">
-            </a>
-            <a href="https://www.instagram.com/suraj_inreallife/?hl=en" class="social-link">
-                <img src="instagram.svg" alt="Instagram" width="20" height="20">
-            </a>
-            </center>
-        </div>
-        <div class="container">
-            <center>
-                <p>&copy; 2023 Suraj Solanki</p>
-               </center>
+        <div class="container footer-inner">
+            <p>&copy; <span id="year">2026</span> Suraj Solanki. Crafted with care.</p>
+            <div class="socials">
+                <a class="social" href="https://www.linkedin.com/in/suraj-solanki/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="icon"><use href="assets/icons.svg#i-linkedin"/></svg></a>
+                <a class="social" href="https://surajblog.medium.com/" target="_blank" rel="noopener" aria-label="Medium"><svg class="icon"><use href="assets/icons.svg#i-medium"/></svg></a>
+                <a class="social" href="https://www.youtube.com/@Suraj_inreallife" target="_blank" rel="noopener" aria-label="YouTube"><svg class="icon"><use href="assets/icons.svg#i-youtube"/></svg></a>
+                <a class="social" href="https://www.instagram.com/suraj_inreallife/" target="_blank" rel="noopener" aria-label="Instagram"><svg class="icon"><use href="assets/icons.svg#i-instagram"/></svg></a>
             </div>
+        </div>
     </footer>
+
+    <button class="to-top" aria-label="Back to top"><svg class="icon"><use href="assets/icons.svg#i-arrow"/></svg></button>
+    <script src="script.js"></script>
+    <script>
+        const q = document.getElementById("search"), empty = document.getElementById("empty");
+        const posts = [...document.querySelectorAll("#posts .post")];
+        q.addEventListener("input", () => {
+            const v = q.value.trim().toLowerCase();
+            let n = 0;
+            posts.forEach((p) => {
+                const hit = !v || (p.dataset.t + " " + p.textContent).toLowerCase().includes(v);
+                p.style.display = hit ? "" : "none";
+                if (hit) { n++; p.classList.add("in"); }
+            });
+            empty.style.display = n ? "none" : "block";
+        });
+    </script>
 </body>
 
 </html>
