@@ -220,10 +220,10 @@ p { margin: 0; }
 /* ---------- YouTube ---------- */
 .yt { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
 .yt-thumb {
-    position: relative; aspect-ratio: 16 / 10; border-radius: 22px; overflow: hidden; display: grid; place-items: center;
-    background: linear-gradient(135deg, #ff3d3d, #b90000); box-shadow: var(--shadow);
+    position: relative; aspect-ratio: 16 / 9; border-radius: 22px; overflow: hidden; display: grid; place-items: center;
+    background: #070b16; box-shadow: var(--shadow);
 }
-.yt-thumb::before { content: ""; position: absolute; inset: 0; background-image: radial-gradient(rgba(255,255,255,.2) 1.5px, transparent 1.5px); background-size: 20px 20px; }
+.yt-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .yt-play { position: relative; width: 86px; height: 86px; border-radius: 50%; background: #fff; color: #e00; display: grid; place-items: center; box-shadow: 0 0 0 16px rgba(255,255,255,.2); transition: transform 0.3s; }
 .yt-play .icon { width: 36px; height: 36px; margin-left: 4px; }
 .yt-thumb:hover .yt-play { transform: scale(1.1); }
